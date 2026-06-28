@@ -1,0 +1,5 @@
+retrospective todos
+SOFI Bills - rent, utilities, etc.
+Save progress, for example uploaded files, and costco washer dryer transcation
+Manual add subscriptions section
+Add filters by date or price, etc.
